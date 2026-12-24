@@ -2,14 +2,15 @@
 # 📁 Smart Folder Organizer & Duplicate File Guard
 
 <p align="center">
-  A Python-powered file management tool that automatically organizes files, detects duplicates, and monitors folders in real time.
+  A Python-powered file management tool that automatically organizes files,
+  detects duplicates, and monitors folders in real time.
 </p>
 
 <p align="center">
-  ![Python](https://img.shields.io/badge/Python-3.10.11-blue?logo=python)
-  ![Standard Library](https://img.shields.io/badge/Dependencies-Zero-success)
-  ![OOP](https://img.shields.io/badge/Design-OOP-orange)
-  ![Platform](https://img.shields.io/badge/Platform-Cross--Platform-lightgrey)
+  <img src="https://img.shields.io/badge/Python-3.10.11-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Dependencies-Zero-success" />
+  <img src="https://img.shields.io/badge/Design-OOP-orange" />
+  <img src="https://img.shields.io/badge/Interface-CLI-lightgrey" />
 </p>
 
 ---
