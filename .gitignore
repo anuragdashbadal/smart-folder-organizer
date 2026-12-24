@@ -1,0 +1,43 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Generated organizer logs and history
+organizer.log
+organizer_history.json
+
+# Generated category folders
+Images/
+Documents/
+Data_Sheets/
+Code/
+Archives/
+Installers/
+Media/
+Others/
+Duplicates/
+
+# Incomplete downloads and temporary files
+*.tmp
+*.part
+*.crdownload
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
